@@ -1,0 +1,9 @@
+# Dependencias y archivos generados por Nuxt
+node_modules
+.nuxt
+.output
+.data
+
+# Archivos locales
+.env
+*.log
